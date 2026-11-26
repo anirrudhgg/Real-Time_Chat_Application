@@ -22,7 +22,7 @@ A chat with disappearing messages, built with Flask and deployed on Google App E
 | Edge | App Engine's default front end | Cloud Load Balancing, Cloud CDN, Cloud Armor (WAF/DDoS) |
 | Auth | None | Firebase Authentication |
 
-The presentation (`Cloud_ppt.pptx`) explains the target design and the cost comparison.
+The presentation ([`docs/Cloud_ppt.pptx`](docs/Cloud_ppt.pptx)) explains the target design and the cost comparison.
 
 ## Cost estimate
 
